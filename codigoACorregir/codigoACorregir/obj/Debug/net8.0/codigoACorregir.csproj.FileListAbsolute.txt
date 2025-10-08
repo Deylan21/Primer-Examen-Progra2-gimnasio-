@@ -1,0 +1,14 @@
+C:\Users\Usuario\Documents\Trabajos de la U\Q3\Progra 2\Tareas\codigoACorregir\codigoACorregir\bin\Debug\net8.0\codigoACorregir.exe
+C:\Users\Usuario\Documents\Trabajos de la U\Q3\Progra 2\Tareas\codigoACorregir\codigoACorregir\bin\Debug\net8.0\codigoACorregir.deps.json
+C:\Users\Usuario\Documents\Trabajos de la U\Q3\Progra 2\Tareas\codigoACorregir\codigoACorregir\bin\Debug\net8.0\codigoACorregir.runtimeconfig.json
+C:\Users\Usuario\Documents\Trabajos de la U\Q3\Progra 2\Tareas\codigoACorregir\codigoACorregir\bin\Debug\net8.0\codigoACorregir.dll
+C:\Users\Usuario\Documents\Trabajos de la U\Q3\Progra 2\Tareas\codigoACorregir\codigoACorregir\bin\Debug\net8.0\codigoACorregir.pdb
+C:\Users\Usuario\Documents\Trabajos de la U\Q3\Progra 2\Tareas\codigoACorregir\codigoACorregir\obj\Debug\net8.0\codigoACorregir.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Documents\Trabajos de la U\Q3\Progra 2\Tareas\codigoACorregir\codigoACorregir\obj\Debug\net8.0\codigoACorregir.AssemblyInfoInputs.cache
+C:\Users\Usuario\Documents\Trabajos de la U\Q3\Progra 2\Tareas\codigoACorregir\codigoACorregir\obj\Debug\net8.0\codigoACorregir.AssemblyInfo.cs
+C:\Users\Usuario\Documents\Trabajos de la U\Q3\Progra 2\Tareas\codigoACorregir\codigoACorregir\obj\Debug\net8.0\codigoACorregir.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Documents\Trabajos de la U\Q3\Progra 2\Tareas\codigoACorregir\codigoACorregir\obj\Debug\net8.0\codigoACorregir.dll
+C:\Users\Usuario\Documents\Trabajos de la U\Q3\Progra 2\Tareas\codigoACorregir\codigoACorregir\obj\Debug\net8.0\refint\codigoACorregir.dll
+C:\Users\Usuario\Documents\Trabajos de la U\Q3\Progra 2\Tareas\codigoACorregir\codigoACorregir\obj\Debug\net8.0\codigoACorregir.pdb
+C:\Users\Usuario\Documents\Trabajos de la U\Q3\Progra 2\Tareas\codigoACorregir\codigoACorregir\obj\Debug\net8.0\codigoACorregir.genruntimeconfig.cache
+C:\Users\Usuario\Documents\Trabajos de la U\Q3\Progra 2\Tareas\codigoACorregir\codigoACorregir\obj\Debug\net8.0\ref\codigoACorregir.dll
